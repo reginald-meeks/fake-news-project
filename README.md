@@ -8,7 +8,7 @@ Download the [ISOT Fake News Dataset](https://onlineacademiccommunity.uvic.ca/is
 
 Create a `data` folder inside the project folder and place `True.csv` and `Fake.csv` inside it.
 
-From the project folder, run:
+From the project folder, run these commands on macOS or Linux:
 
 ```bash
 python3 -m venv .venv
@@ -21,11 +21,11 @@ python -m pip install pandas scikit-learn
 With the virtual environment activated, run:
 
 ```bash
-python inspect_data.py
+python prepare_data.py
 python train_models.py
 ```
 
-- `inspect_data.py` labels and combines the articles, removes blank and exact duplicate texts, and saves `data/news_cleaned.csv`.
+- `prepare_data.py` labels and combines the articles, removes blank and exact duplicate texts, and saves `data/news_cleaned.csv`.
 - `train_models.py` converts text into TF-IDF features, trains both models, and prints accuracy, precision, recall, and F1.
 
 Run the preparation script before the training script. Both commands must be run from the project folder.
@@ -67,4 +67,4 @@ Performance on this test split does not establish reliable classification of art
 
 ## Dataset Files
 
-Dataset files and the virtual environment are excluded from GitHub. Download the dataset and follow the setup instructions before running the scripts.
+Dataset files and the virtual environment are excluded from GitHub. Download the dataset and follow the setup instructions before running the scripts. instructions before running the scripts.
